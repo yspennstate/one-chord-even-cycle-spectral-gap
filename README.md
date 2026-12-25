@@ -1,5 +1,7 @@
 # Which chord of an even cycle preserves its spectral gap
 
+Zenodo: [doi:10.5281/zenodo.24125373](https://doi.org/10.5281/zenodo.24125373) (all versions).
+
 Paper and checking code for the following one-edge case of Question 4 in Diaconis, *Some things we've learned (about
 Markov chain Monte Carlo)*, Section 5. Add one edge of conductance w > 0 to the cycle C_n, n = 2m >= 4.
 
