@@ -1,5 +1,7 @@
 # Which chord of an even cycle preserves its spectral gap
 
+[Paper (PDF)](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24125373](https://doi.org/10.5281/zenodo.24125373) (all versions).
 
 Paper and checking code for the following one-edge case of Question 4 in Diaconis, *Some things we've learned (about
